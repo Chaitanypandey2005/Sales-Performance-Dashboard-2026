@@ -26,3 +26,8 @@ Download the .pbix file and open it in Power BI Desktop.
 
 ## Author
 Chaitany Pandey
+
+
+## Dashboard Preview
+![Sales Performance Dashboard 2026]
+(dashboard.png)
