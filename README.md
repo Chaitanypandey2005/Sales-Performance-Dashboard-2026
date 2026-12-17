@@ -26,3 +26,37 @@ Download the .pbix file and open it in Power BI Desktop.
 
 ## Author
 Chaitany Pandey
+
+
+<div align="center">
+<img src="">
+</div>
+
+---
+
+## Customer Analysis Dashboard
+
+An interactive Power BI dashboard that analyzes customer demographics, regional distribution and profitability.
+
+![Customer Analysis Dashboard](customer-analysis-dashboard.png)
+
+### Key Insights
+
+- **Gender split:** Male and Female customers are almost equal in number, with a small "Other" segment.
+- **Regional view:** West has the highest customer count, while East has the lowest, though the gap between regions is small.
+- **State distribution:** Uttar Pradesh holds the largest share of customers (about 12.5%), followed by Maharashtra, Madhya Pradesh and Tamil Nadu.
+- **Top customers:** A few customers contribute the highest profit, each crossing roughly 0.25M.
+
+### Dashboard Visuals
+
+- Total Customers and Sum of Age by Gender (bar chart)
+- Total Customers by Region (line chart)
+- Total Customers by State (pie chart)
+- Total Profit by Customer Name (bar chart)
+- Slicers: Gender, Region, State
+
+### Tools Used
+
+- Power BI
+- DAX
+- GitHub
